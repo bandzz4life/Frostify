@@ -188,7 +188,7 @@ License information will be announced before the first official release.
 ---
 
 <p align="center">
-  <img src="YOUR_FROSTIFY_BANNER_URL" width="400" alt="Frostify">
+<img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />
 </p>
 
 <h3 align="center">❄️ FROSTIFY</h3>
