@@ -1,4 +1,4 @@
-\<p align="center">   <img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />" alt="Frostify Banner" width="850"> \</p>
+<img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />" alt="Frostify Banner" width="850"> \</p>
 
 ### Freeze the limits. Customize your music.
 
