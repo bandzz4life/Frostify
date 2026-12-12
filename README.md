@@ -1,100 +1,200 @@
 <img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />
-![GitHub Issues](https://img.shields.io/github/issues/bandzz4life/Frostify?style=flat-square&label=issues)
-![Latest Release](https://img.shields.io/github/v/release/bandzz4life/Frostify?style=flat-square&label=latest%20version)
-![GitHub Downloads](https://img.shields.io/github/downloads/bandzz4life/Frostify/total?style=flat-square&label=total%20downloads)
-![Discord](https://img.shields.io/discord/YOUR_DISCORD_ID?style=flat-square&label=chat&logo=discord&color=5865F2)
-### Freeze the limits. Customize your music.
+<p align="center">
+  <img src="YOUR_FROSTIFY_BANNER_URL" width="900" alt="Frostify Banner">
+</p>
 
-**Frostify** is a Spotify customization platform inspired by Spicetify, designed to give users more control over their Spotify experience through custom themes, extensions, UI modifications, and personalization.
+<h3 align="center">Freeze the limits. Customize your music.</h3>
 
-Make Spotify yours. Give it a completely different look, add new functionality, and build your own experience.
+<p align="center">
+  A powerful Spotify customization platform.<br>
+  Themes, extensions, plugins, and a completely personalized experience.
+</p>
 
-\<p align="center">
-&#x20; \<strong>Modern. Customizable. Powerful.\</strong>
-\</p>
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME/Frostify/releases">
+    <img src="https://img.shields.io/github/v/release/YOUR_USERNAME/Frostify?style=for-the-badge&color=00c8ff&label=VERSION" alt="Latest Version">
+  </a>
+  <a href="https://github.com/YOUR_USERNAME/Frostify/stargazers">
+    <img src="https://img.shields.io/github/stars/YOUR_USERNAME/Frostify?style=for-the-badge&color=00c8ff&label=STARS" alt="Stars">
+  </a>
+  <a href="https://github.com/YOUR_USERNAME/Frostify/issues">
+    <img src="https://img.shields.io/github/issues/YOUR_USERNAME/Frostify?style=for-the-badge&color=00c8ff&label=ISSUES" alt="Issues">
+  </a>
+  <a href="https://github.com/YOUR_USERNAME/Frostify/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/YOUR_USERNAME/Frostify?style=for-the-badge&color=00c8ff" alt="License">
+  </a>
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-themes">Themes</a> •
+  <a href="#-extensions">Extensions</a> •
+  <a href="#-roadmap">Roadmap</a> •
+  <a href="#-community">Community</a>
+</p>
+
+---
+
+## 🌨️ Introduction
+
+**Frostify** is an open customization platform inspired by Spicetify, built to transform the Spotify desktop experience.
+
+Take control of your music interface with custom themes, powerful extensions, visual modifications, and an expanding customization ecosystem.
+
+Whether you want a completely redesigned interface or just a few small improvements, Frostify aims to give you the tools to make Spotify your own.
+
+> Your music. Your interface. Your rules.
 
 ---
 
 ## ✨ Features
 
-- 🎨 **Custom Themes** — Transform Spotify with custom colors, layouts, and visual styles.
-- 🧩 **Extensions** — Add additional functionality and features to your Spotify client.
-- ❄️ **Frostify Marketplace** — Discover and install community-created themes and extensions. *(Planned)*
-- ⚙️ **Customization** — Personalize different parts of the Spotify interface.
-- 🖌️ **CSS Modifications** — Apply custom CSS to change the appearance of Spotify.
-- 📦 **Theme Management** — Install, manage, and switch between themes.
-- 🔧 **Developer Support** — Create and share your own Frostify themes and extensions.
+| Feature | Description |
+|:--|:--|
+| 🎨 Custom Themes | Completely customize Spotify's appearance. |
+| 🧩 Extensions | Expand Spotify with additional functionality. |
+| ❄️ Theme Marketplace | Discover and install community themes. |
+| 🔌 Plugin Support | Extend the platform with plugins. |
+| 🖌️ Custom CSS | Control colors, layouts, and interface elements. |
+| ⚙️ Theme Manager | Manage and switch between themes. |
+| 📦 Extension Manager | Organize installed extensions. |
+| 🔄 Updates | Keep your customization environment updated. |
 
-## 🚀 Getting Started
-
-Frostify is currently under development.
-
-Installation instructions and official releases will be published here when the project is ready.
-
-### Requirements
-
-- Windows, macOS, or Linux (depending on supported builds).
-- Spotify desktop application.
-- Git (for source development).
-- Node.js (if required by the selected build).
-
-## 🎨 Customization
-
-Frostify aims to support a customizable ecosystem.
-
-| Customization | Description                  |
-| ------------- | ---------------------------- |
-| Themes        | Change Spotify's appearance  |
-| Extensions    | Add additional functionality |
-| CSS           | Customize interface elements |
-| Plugins       | Expand the platform          |
-| Marketplace   | Discover community creations |
-
-## 🧊 Project Roadmap
-
-- [x] Project branding and identity
-- [ ] Core Frostify engine
-- [ ] Spotify integration
-- [ ] Theme installation system
-- [ ] Extension support
-- [ ] Custom CSS editor
-- [ ] Theme marketplace
-- [ ] Extension marketplace
-- [ ] Graphical user interface
-- [ ] Automatic updates
-- [ ] Community theme sharing
-
-## 🛠️ Development
-
-Frostify is being developed as an independent Spotify customization project.
-
-Contributions, suggestions, theme developers, and extension developers are welcome.
-
-### Contributing
-
-1. Fork this repository.
-2. Create a new branch.
-3. Make your changes.
-4. Submit a pull request.
-
-## ⚠️ Disclaimer
-
-Frostify is an independent, community-driven project inspired by Spotify customization tools such as Spicetify.
-
-Frostify is not affiliated with, endorsed by, or officially associated with Spotify AB or Spicetify.
-
-Spotify is a trademark of Spotify AB.
-
-## 📜 License
-
-License information will be added before the first official release.
+*Features listed above represent the planned Frostify ecosystem and are subject to development.*
 
 ---
 
-\<p align="center">
-&#x20; \<strong>❄️ FROSTIFY\</strong>
-&#x20; \<br>
-&#x20; Freeze the limits. Customize your music.
-&#x20; \<br>\<br>
-&#x20; Made for customization enthusiasts.
-\</p>
+## 🖥️ Screenshots
+
+<p align="center">
+  <i>Application previews coming soon.</i>
+</p>
+
+<!-- Add screenshots here when available -->
+
+---
+
+## 🎨 Themes
+
+Give Spotify an entirely new appearance.
+
+Frostify aims to support a community-driven theme ecosystem where users can discover, install, manage, and share custom themes.
+
+Planned theme capabilities:
+
+- Custom color palettes.
+- Background customization.
+- Interface redesigns.
+- Custom typography.
+- CSS modifications.
+- Community-created themes.
+
+---
+
+## 🧩 Extensions
+
+Extend the functionality of your Spotify experience.
+
+Frostify is designed to support an expandable extension ecosystem.
+
+Planned capabilities:
+
+- Custom extensions.
+- Extension management.
+- Community contributions.
+- Additional interface functionality.
+- Easy installation and removal.
+
+---
+
+## 📥 Installation
+
+<kbd>COMING SOON</kbd>
+
+Frostify is currently under development.
+
+Official installation instructions, downloads, and setup documentation will be published with the first release.
+
+### Requirements
+
+- Spotify desktop application.
+- Supported operating system.
+- Git and development dependencies (for contributors).
+
+---
+
+## 🧊 Roadmap
+
+Track the development of Frostify.
+
+- [x] Project branding and identity
+- [x] GitHub project setup
+- [ ] Core customization engine
+- [ ] Spotify integration
+- [ ] Theme installation system
+- [ ] Extension framework
+- [ ] Custom CSS editor
+- [ ] Graphical user interface
+- [ ] Built-in theme manager
+- [ ] Extension manager
+- [ ] Frostify marketplace
+- [ ] Automatic updates
+- [ ] Official public release
+
+---
+
+## 🛠️ Development
+
+Want to contribute to Frostify?
+
+Contributions from developers, designers, theme creators, and extension developers are welcome.
+
+### Contributing
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
+
+---
+
+## 💬 Community
+
+Stay connected with Frostify.
+
+- **GitHub:** [View Repository](https://github.com/YOUR_USERNAME/Frostify)
+- **Issues:** [Report a Bug](https://github.com/YOUR_USERNAME/Frostify/issues)
+- **Discussions:** [Join the Discussion](https://github.com/YOUR_USERNAME/Frostify/discussions)
+- **Discord:** Coming soon.
+
+---
+
+## ⚖️ Disclaimer
+
+Frostify is an independent project inspired by Spotify customization tools such as Spicetify.
+
+Frostify is not affiliated with, endorsed by, or sponsored by Spotify AB or Spicetify.
+
+Spotify is a registered trademark of Spotify AB.
+
+---
+
+## 📜 License
+
+License information will be announced before the first official release.
+
+---
+
+<p align="center">
+  <img src="YOUR_FROSTIFY_BANNER_URL" width="400" alt="Frostify">
+</p>
+
+<h3 align="center">❄️ FROSTIFY</h3>
+
+<p align="center">
+  <i>Freeze the limits. Customize your music.</i>
+  <br><br>
+  Built for customization enthusiasts.
+</p>
