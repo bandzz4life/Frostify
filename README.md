@@ -1,5 +1,8 @@
-<img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />" alt="Frostify Banner" width="850"> \</p>
-
+<img src="https://www.image2url.com/r2/default/images/1797062567403-cb0c7fba-af09-4ca4-b355-99b8195a2879.png" alt="image" />
+![GitHub Issues](https://img.shields.io/github/issues/YOUR_USERNAME/Frostify?style=flat-square&label=issues)
+![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/Frostify?style=flat-square&label=latest%20version)
+![GitHub Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/Frostify/total?style=flat-square&label=total%20downloads)
+![Discord](https://img.shields.io/discord/YOUR_DISCORD_ID?style=flat-square&label=chat&logo=discord&color=5865F2)
 ### Freeze the limits. Customize your music.
 
 **Frostify** is a Spotify customization platform inspired by Spicetify, designed to give users more control over their Spotify experience through custom themes, extensions, UI modifications, and personalization.
